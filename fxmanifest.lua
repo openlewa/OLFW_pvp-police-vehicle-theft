@@ -2,6 +2,7 @@ fx_version 'cerulean'
 game 'gta5'
 
 name 'pvp-police-vehicle-theft'
+author 'openlewa'
 description 'Police vehicle weapon theft with wanted level escalation'
 version '1.0.0'
 
